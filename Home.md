@@ -4,7 +4,7 @@ The FreePMU project delivers an open source Phasor Measurement Unit (PMU) for po
 
 ## FreePMU Wiki Table of Contents
 
-[How to calibrate the FreePMU](Wiki/FreePMU-calibration)
+[How to calibrate the FreePMU](FreePMU-calibration)
 
 
 ## Acknoledgments
